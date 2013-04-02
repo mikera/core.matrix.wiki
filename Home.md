@@ -16,3 +16,4 @@ Key objectives:
 
 * [[NDArray Implementation]] - design notes for Clojure NDArray implementation
 * [[Implementation Guide]] - for people building a core.matrix implementation
+* [[Contributing]]
