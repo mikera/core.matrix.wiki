@@ -1,0 +1,26 @@
+## Overview
+
+core.matrix supports multiple implemntations of vector/matrix maths conforming to the same API.
+
+### Implementations included in core.matrix
+
+ - persistent-vector : regular Clojure vectors work as core.matrix implementations
+ - double-array : Java double[] arrays work as 1D mutable vectors 
+ - ndarray : a general propose mutable n-dimensional array, stores objects of any type
+ - sequence : Clojure sequences (anything implementing ISeq) can be used
+
+### Main external core.matrix implementations:
+
+ - [vectorz-clj](https://github.com/mikera/vectorz-clj) : An implementation based on the Java Vectorz library, which offers fast pure-Java matrix and vector computation with double-valued matrices. Designed for games, simulations and machine learning.
+
+### Work in progress / experimental implementations
+
+ - [Clatrix](https://github.com/tel/clatrix) : A wrapper of jblas which in turns wraps the BLAS native libraries for matrix computation. High performance for large matrices.
+ - [Parallel Colt](https://github.com/siscia/parallel-colt-matrix/blob/master/test/parallel_colt_matrix/core_test.clj) - Support for Parallel Colt matrices
+
+### Example implementations we might want to support in the future:
+
+ - Apache Commons maths
+ - javax.vecmath (part of Java3D)
+ - EJML
+ - UJMP
