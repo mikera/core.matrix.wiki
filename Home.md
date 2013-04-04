@@ -15,6 +15,7 @@ Key objectives:
 ### Tutorials / guides
 
 * [[Vectors vs. Matrices]]
+* [[Matrix Implementations]]
 
 ### Contributing / design discussion
 
