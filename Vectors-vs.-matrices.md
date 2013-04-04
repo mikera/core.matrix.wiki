@@ -4,18 +4,18 @@ core.matrix supports both vectors (1D arrays) and matrices (2D arrays). This pag
 
 ### Matrix properties
 
-* Can be though of as a 2D nested array e.g.: [[1 2 3] [4 5 6] [7 8 9]]
+* Can be though of as a 2D nested array e.g.: `[[1 2 3] [4 5 6] [7 8 9]]`
 * Always have `dimensionality` 2 - equivalent to a 2D array
-* Are indexed by [row column]
+* Are indexed by `[row column]`
 * Can be transposed, which reverses rows and columns
 * Support some matrix-only operations, e.g. `det`, `trace`
 * A `slice` of a Matrix is a 1D vector
 
 ### Vector properties
 
-* Can be though of as a 1D array e.g.: [1 2 3]
+* Can be though of as a 1D array e.g.: `[1 2 3]`
 * Always have `dimensionality` 1 - equivalent to a 1D array
-* Are indexed by [position]
+* Are indexed by `[position]`
 * Transposing a vector is the identity function: if you call `transpose` on a vector, you will get the same vector back unchanged
 * Supports some vector-only operations, e.g. `distance`, `dot-product`
 * A `slice` of a vector is a 0D scalar
