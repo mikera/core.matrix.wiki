@@ -12,7 +12,11 @@ Key objectives:
 * Provide a foundation layer for other projects (e.g. [Incanter](http://incanter.org/))
 * Maintain excellent performance wherever possible
 
-### Contents
+### Tutorials / guides
+
+* [[Vectors vs. Matrices]]
+
+### Contributing / design discussion
 
 * [[NDArray Implementation]] - design notes for Clojure NDArray implementation
 * [[Implementation Guide]] - for people building a core.matrix implementation
