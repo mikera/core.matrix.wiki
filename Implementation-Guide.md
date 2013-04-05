@@ -3,6 +3,25 @@
 This guide is for people who want to create a core.matrix implementation.
 i.e. extend core.matrix to work with a new underlying matrix library
 
+We encourage you to extend the clojure.core.matrix protocols to different types of matrices / multi-dimensional
+data formats. This is relatively easy and is referred to as a clojure.core.matrix "implementation". You can write an
+implementation for a wide variety of purposes:
+
+ - Java matrix libaries that you want to wrap for use with clojure.core.matrix
+ - Custom Clojure data structures
+ - "array-like" objects that can be viewed as matrices (e.g. bitmap images)
+ - Tabular "result-set" objects 
+ 
+Depending on the requirements, you may choose to implement support for some or all core.matrix APIs. Writing a
+implementation that supports just the essential protocols is pretty simple. If you want to add extra features 
+or obtain faster performance, you can implement the other protocols as needed at a later date. 
+
+If you are interested in creating a clojure.core.matrix implementation, please read:
+
+ - https://github.com/mikera/matrix-api/wiki/Implementation-Guide
+ 
+Also please be aware that prior to version 1.0.0, the API is still in flux and you can expect some breaking 
+changes.
 
 ### Minimum requirements
 
