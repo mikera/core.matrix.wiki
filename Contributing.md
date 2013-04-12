@@ -16,6 +16,7 @@ Discussions related to core.matrix development generally take place on the "Nume
 - Joel Boehland (jolby)
 - Alex Burka (durka)
 - Edmund Jackson (ejackson)
+- Paul Lam (Quantisan)
 - Ben Mabey (bmabey)
 - Matthew Willson (mjwillson)
 - Simone Mosciatti (siscia)
