@@ -9,3 +9,13 @@ The reason for this is so that core.matrix can become part of "official Clojure"
 Discussions related to core.matrix development generally take place on the "Numerical Clojure" group:
 
  - https://groups.google.com/forum/?fromgroups#!forum/numerical-clojure
+
+## Current Contributor list
+
+- Mike Anderson (mikera)
+- Joel Boehland (jolby)
+- Alex Burka (durka)
+- Edmund Jackson (ejackson)
+- Ben Mabey (bmabey)
+- Matthew Willson (mjwillson)
+- Simone Mosciatti (siscia)
