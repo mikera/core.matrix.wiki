@@ -20,3 +20,5 @@ Discussions related to core.matrix development generally take place on the "Nume
 - Ben Mabey (bmabey)
 - Matthew Willson (mjwillson)
 - Simone Mosciatti (siscia)
+- (Heffalump)
+- (grtlr)
