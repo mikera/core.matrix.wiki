@@ -16,3 +16,4 @@ Ideas for NDArray implementation as part of core.matrix
 * Konrad Hinsen's clj-multiarray : https://code.google.com/p/clj-multiarray/
 * Joel Boehland's arrayspace : https://github.com/jolby/arrayspace
 * NDWrappers in core.matrix : https://github.com/mikera/matrix-api/blob/master/src/main/clojure/clojure/core/matrix/impl/wrappers.clj
+* NumPy's NDArray docs: http://docs.scipy.org/doc/numpy/reference/arrays.ndarray.html
