@@ -17,7 +17,7 @@ core.matrix supports multiple implemntations of vector/matrix maths conforming t
 ### Work in progress / experimental implementations
 
  - [Parallel Colt](https://github.com/siscia/parallel-colt-matrix/blob/master/test/parallel_colt_matrix/core_test.clj) - Support for Parallel Colt matrices
- - [Cerebro](https://github.com/eprunier/cerebro) inital support for EJML 
+ - [Cerebro](https://github.com/eprunier/cerebro) - inital support for EJML 
 
 ### Example implementations we might want to support in the future:
 
