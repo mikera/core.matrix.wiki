@@ -15,10 +15,12 @@ Key objectives:
 ### Tutorials / guides
 
 * [[Core design ideas]]
-* [[core.matrix internals]]
 * [[Vectors vs. Matrices]]
 * [[Matrix Implementations]]
 
+### Information for core.matrix developers and implementers
+
+* [[core.matrix internals]]
 
 ### Contributing / design discussion
 
