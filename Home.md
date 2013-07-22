@@ -15,7 +15,8 @@ Key objectives:
 ### Tutorials / guides
 
 * [[Vectors vs. Matrices]]
-* [[Matrix Implementations]]
+* [[Matrix Implementations]]#
+* [vectorz-clj example](https://github.com/mikera/vectorz-clj/wiki/Examples)
 
 ### Information for core.matrix developers and implementers
 
