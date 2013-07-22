@@ -14,9 +14,9 @@ Key objectives:
 
 ### Tutorials / guides
 
-* [[Vectors vs. Matrices]]
-* [[Matrix Implementations]]
-* [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) (external link to vectorz-clj Wiki)
+* [[Vectors vs. Matrices]] - FAQ on the differences between 1D vectors and 2D matrices
+* [[Matrix Implementations]] - what `core.matrix` implementations are currently available?
+* [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj Wiki
 
 ### Information for core.matrix developers and implementers
 
