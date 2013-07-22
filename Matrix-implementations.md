@@ -11,8 +11,8 @@ core.matrix supports multiple implemntations of vector/matrix maths conforming t
 
 ### Main external core.matrix implementations:
 
- - [vectorz-clj](https://github.com/mikera/vectorz-clj) : An implementation based on the Java Vectorz library, which offers fast pure-Java matrix and vector computation with double-valued matrices. Designed for games, simulations and machine learning.
- - [Clatrix](https://github.com/tel/clatrix) : A wrapper of jblas which in turns wraps the BLAS native libraries for matrix computation. High performance for large matrices.
+ - [vectorz-clj](https://github.com/mikera/vectorz-clj) : An implementation based on the [Vectorz](https://github.com/mikera/vectorz) library, which offers fast pure-JVM matrix and vector computation with double-valued matrices. Designed for games, simulations and machine learning.
+ - [Clatrix](https://github.com/tel/clatrix) : A wrapper of jblas which in uses the BLAS native libraries for matrix computation. Offers high performance for large matrices, at the cost of needing a native code dependency.
 
 ### Work in progress / experimental implementations
 
@@ -23,5 +23,4 @@ core.matrix supports multiple implemntations of vector/matrix maths conforming t
 
  - Apache Commons maths
  - javax.vecmath (part of Java3D)
- - EJML
  - UJMP
