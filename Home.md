@@ -14,16 +14,18 @@ Key objectives:
 
 ### Tutorials / guides
 
-* [[Core design ideas]]
 * [[Vectors vs. Matrices]]
 * [[Matrix Implementations]]
 
 ### Information for core.matrix developers and implementers
 
 * [[core.matrix internals]]
-
-### Contributing / design discussion
-
-* [[NDArray Implementation]] - design notes for Clojure NDArray implementation
 * [[Implementation Guide]] - for people building a core.matrix implementation
 * [[Contributing]]
+
+### Work in progress/ design discussion
+
+These pages contain working ideas, notes and discussions for future development.
+
+* [[Core design ideas]]
+* [[NDArray Implementation]] - design notes for Clojure NDArray implementation
