@@ -4,7 +4,7 @@ core.matrix supports both vectors (1D arrays) and matrices (2D arrays). This pag
 
 ### Matrix properties
 
-* Can be thought of as a 2D nested array, e.g. ` [[1 2 3] [4 5 6] [7 8 9]] `
+* Can be thought of as a 2D nested array, e.g. `\[\[1 2 3\] \[4 5 6\] \[7 8 9\]\]`
 * Always have `dimensionality` 2; equivalent to a 2D array
 * Are indexed by `[row column]`
 * Can be transposed, which reverses rows and columns
