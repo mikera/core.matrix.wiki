@@ -15,6 +15,8 @@ Key objectives:
 ### Tutorials / guides
 
 * [[Vectors vs. Matrices]] - FAQ on the differences between 1D vectors and 2D matrices
+* [[Broadcasting]] - how broadcasting works in `core.matrix`
+* [[Views]] - what are views, and how to use them
 * [[Matrix Implementations]] - what `core.matrix` implementations are currently available?
 * [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj Wiki
 
