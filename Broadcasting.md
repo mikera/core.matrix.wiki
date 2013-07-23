@@ -18,3 +18,23 @@ The `clojure.core.matrix/broadcast` function can be used to explicitly broadcast
 (broadcast 1.0 [3 2])
 ; => #<NDWrapper [[1.0 1.0] [1.0 1.0] [1.0 1.0]]>
 ```
+
+### Implicit Broadcasting
+
+Implicit broadcasting works only with [[Elementwise operations]]. This allows you to use lower dimensional (or scalar) arguments which will automatically be broadcast to work with higher-dimensional arguments.
+
+Examples:
+
+```clojure
+;; Implicit broadcasting of a scalar to match a 2x2 matrix
+(add [[1 2] [3 4]] 1.5)
+; => [[2.5 3.5] [4.5 5.5]]
+```
+
+
+For implicit broadcasting to work, the following rules must all be followed:
+- The function must be an elementwise `core.matrix` function
+- The argument to be broadcasted must be compatible with the target shape (see below)
+- An argument which is the target of a mutable operation can never be broadcast. i.e. only argments that are being read from can be broadcast
+- The broadcasting must be possible purely by appending leading dimensions. Implicit broadcasting will not duplicate a length 1 dimension five times to produce a length 5 dimension, for example.
+
