@@ -19,6 +19,15 @@ The `clojure.core.matrix/broadcast` function can be used to explicitly broadcast
 ; => #<NDWrapper [[1.0 1.0] [1.0 1.0] [1.0 1.0]]>
 ```
 
+If a `broadcast` operations succeeds, you are guaranteed that the returned array has the exact shape requested.
+
+The broadcasted array may or may not be a view: this depends on the underlying matrix implementation. In general, you should not attempt to mutate a broadcasted array. If you want to mutate the result of  broadcasted matrix operation, you can use the `mutable-matrix` function:
+
+```clojure
+(def M (mutable-matrix (broadcast A target-shape)))
+;; M is now guaranteed to be a mutable matrix containing a copy of the broadcasted array A
+```
+
 ### Implicit Broadcasting
 
 Implicit broadcasting works only with [[Elementwise operations]]. This allows you to use lower dimensional (or scalar) arguments which will automatically be broadcast to work with higher-dimensional arguments.
