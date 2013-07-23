@@ -31,10 +31,24 @@ Examples:
 ; => [[2.5 3.5] [4.5 5.5]]
 ```
 
-
 For implicit broadcasting to work, the following rules must all be followed:
 - The function must be an elementwise `core.matrix` function
 - The argument to be broadcasted must be compatible with the target shape (see below)
 - An argument which is the target of a mutable operation can never be broadcast. i.e. only argments that are being read from can be broadcast
 - The broadcasting must be possible purely by appending leading dimensions. Implicit broadcasting will not duplicate a length 1 dimension five times to produce a length 5 dimension, for example.
 
+Two shapes are compatible for the purposes of implicit broadcasting if the larger shape can be constructed *purely* by adding additional leading dimensions. 
+
+```
+;; compatible: the second can be created from the first by adding [2 3 ....] 
+    [3 4]
+[2 3 3 4]
+
+;; not compatible: the last dimension does not match:
+    [3 3]
+[2 3 3 4]
+
+;; not compatible: implicit broadcasting does not replicate the length 1 dimension
+    [1 3]
+[2 3 3 3]
+```
