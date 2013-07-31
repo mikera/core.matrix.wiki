@@ -7,3 +7,4 @@ This page serves as a reference of design ideas that lay in core of core.matrix.
  * Mike: not sure if reshape can always be fast - doesn't it often imply making a full copy of data?
 * it is assumed by default implementations of protocols that `get-` (and `set-…!` for mutable implementations) are fast and that the data is arranged in row-major order in memory (so the access is as sequential as possible);
 * when it's motivated by performance reasons, default protocol implementations can coerce at least one input argument to NDArray (copying the data) and return NDArray instead of original datatype (`mul` on immutable implementations is one of examples); this effect should be stated in `default.clj` in documentation for protocol implementation.
+* second element of operations such as matrix multiplication can be internally coerced to the type of first element, so be aware of your types
