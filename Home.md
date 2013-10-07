@@ -24,8 +24,8 @@ Key objectives:
 
 Dmitry (si14) has contributed some nice visualizations of core.matrix protocol implementation coverage and performance:
 
- - [Implementation coverage](http://mikera.github.io/matrix-api/summary.html)
- - [Performance matrix](http://mikera.github.io/matrix-api/bench.html)
+ - [Implementation coverage](http://mikera.github.io/core.matrix/summary.html)
+ - [Performance matrix](http://mikera.github.io/core.matrix/bench.html)
 
 Wiki Links:
 * [[core.matrix internals]]
