@@ -18,10 +18,10 @@ core.matrix supports multiple implemntations of vector/matrix maths conforming t
 
  - [Parallel Colt](https://github.com/siscia/parallel-colt-matrix/blob/master/test/parallel_colt_matrix/core_test.clj) - Support for Parallel Colt matrices
  - [Cerebro](https://github.com/eprunier/cerebro) - inital support for EJML 
- - [image-matrix](https://github.com/clojure-numerics/image-matrix) - Support for treating a Java BufferedImage as a matrix of pixel colour data.
+ - [image-matrix](https://github.com/clojure-numerics/image-matrix) - Support for treating a Java BufferedImage as a matrix of pixel colour data
+ - [apache-commons-matrix](https://github.com/adereth/apache-commons-matrix) - Support for Apache Commons Math matrices
 
 ### Example implementations we might want to support in the future:
 
- - Apache Commons maths
  - javax.vecmath (part of Java3D)
  - UJMP
