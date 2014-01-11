@@ -22,6 +22,11 @@ core.matrix supports both vectors (1D arrays) and matrices (2D arrays). This pag
 
 ### Why have both?
 
+This topic has been discussed a few times in the Numerical Clojure group. It boils down to there being two different perspectives:
+
+- The **array programming** viewpoint, where all possible shapes of array are supported: in this case 1D vectors are a distinct type and don't have a row/column distinction
+- The **mathematical matrix** viewpoint, where everything is a 2D matrix. "Row vectors" and "column vectors" are really 1xN and Nx1 matrices in terms of their behaviour.
+
 Technically, you can always emulate vectors by using matrices. Use either a Nx1 column matrix or a 1xN row matrix. Indeed, some mathematics systems (like MATLAB) expect you to do just this.
 
 However, there are some important reasons that we need to have both:
@@ -33,6 +38,8 @@ However, there are some important reasons that we need to have both:
 ### Which should I use?
 
 Usually this will be clear from what is needed for your problem. If you need a 2D array of numbers then use a matrix. If you need a 1D array of numbers then use a vector.
+
+If in doubt, the **array programming** approach (a mix of 1D vectors and 2D matrices) is generally recommended - this is the most idiomatic style supported by `core.matrix` and is likely to result in slightly cleaner and more logical code. It also has the potentially to be *very slightly more efficient*, as 1D vectors can benefit from more efficient indexing techniques.
 
 ### Further discussion / reading:
 
