@@ -36,6 +36,8 @@ TODO: Not sure about allowing the `:all` special keyword as it can be easily rep
  - maps `=>` optional advanced indexing arguments?
 TODO: Example needed.
  - arbitrary core.matrix vector `=>` use the values in the vector for indexing (treat as a list)
+
+
 ### Setting the selection
 How should the Setting of the selection be supported? 
 - Via methods `sel-set` and `sel-set!`? 
