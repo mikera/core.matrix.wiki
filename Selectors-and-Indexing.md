@@ -28,7 +28,7 @@ Several types may be useful for indexing along a given dimension:
  - functions `=>` call with (f array dim-number) to get a new indexing value
  - `:all` `=>` selects the entire dimension (all indexes)
  - maps `=>` optional advanced indexing arguments?
- - arbitrary core.matrix vector => use the values in the vector for indexing (treat as a list)
+ - arbitrary core.matrix vector `=>` use the values in the vector for indexing (treat as a list)
 
 ### Indexing functions
 
