@@ -16,7 +16,7 @@ Some implementations, including Vectorz, provide a facility for lightweight view
 
 ### `sel` operator
 
-See PR:
+See PR: https://github.com/mikera/core.matrix/pull/118
 
 ### Indexing types
 
@@ -28,6 +28,7 @@ Several types may be useful for indexing along a given dimension:
  - functions `=>` call with (f array dim-number) to get a new indexing value
  - `:all` `=>` selects the entire dimension (all indexes)
  - maps `=>` optional advanced indexing arguments?
+ - arbitrary core.matrix vector => use the values in the vector for indexing (treat as a list)
 
 ### Indexing functions
 
