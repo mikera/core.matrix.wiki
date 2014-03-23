@@ -16,6 +16,19 @@ Some implementations, including Vectorz, provide a facility for lightweight view
 
 ### `sel` operator
 
+See PR:
+
+### Indexing types
+
+Several types may be useful for indexing along a given dimension:
+
+ - integer values `=>` slice to a specific value on the dimension (removes the dimension)
+ - lists / vectors `=>` select the specific indexed values in the order given
+ - sets `=>` select the specified elements in numerical order
+ - functions `=>` call with (f array dim-number) to get a new indexing value
+ - `:all` `=>` selects the entire dimension (all indexes)
+ - maps `=>` optional advanced indexing arguments?
+
 ### Indexing functions
 
 ### Ordering
