@@ -37,4 +37,5 @@ Wiki Links:
 These pages contain working ideas, notes and discussions for future development.
 
 * [[Core design ideas]]
+* [[Selectors and Indexing]]
 * [[NDArray Implementation]] - design notes for Clojure NDArray implementation
