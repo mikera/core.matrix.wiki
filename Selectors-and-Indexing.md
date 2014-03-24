@@ -37,6 +37,11 @@ TODO: Not sure about allowing the `:all` special keyword as it can be easily rep
 TODO: Example needed.
  - arbitrary core.matrix vector `=>` use the values in the vector for indexing (treat as a list)
 
+### Selection Types
+
+Question: Do we need to reify first class selection objects?
+
+This might be useful to separate the result of a selection from operations on selections - e.g. if the selection was going to be used to selectively update parts of multiple arrays.
 
 ### Setting the selection
 How should the Setting of the selection be supported? 
