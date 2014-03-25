@@ -4,4 +4,4 @@ Placeholder for design ideas about how to sort arrays
 
 - Allow sorting / re-ordering of arrays along arbitrary dimensions
 - Use of arbitrary sorting criteria / custom comparators
-- Compatibility and consistency with [[Selection and indexing]] functionality
+- Compatibility and consistency with [[Selectors and Indexing]] functionality
