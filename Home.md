@@ -38,4 +38,5 @@ These pages contain working ideas, notes and discussions for future development.
 
 * [[Core design ideas]]
 * [[Selectors and Indexing]]
+* [[Sorting]]
 * [[NDArray Implementation]] - design notes for Clojure NDArray implementation
