@@ -122,3 +122,24 @@ If return keys are passed in r parameter, returns only specified keys
 Intended usage: (let [{:keys [Q A Qinv]} (eigen-decomposition M)] ....)
                 (let [{:keys [A]} (eigen-decomposition M [:A])] ....)
 ```
+
+### solve
+**(solve A B)**
+```
+Solves a linear matrix equation, or system of linear scalar equations.
+
+Where:
+    - A is a square matrix containing the coefficients of the linear system
+    - B is a vector containing the right-hand side of the linear system. 
+If B is missing, it is taken as an identity matrix and returns inverse of A
+
+Intended usage: (let [X (solve A B)] ....)
+```
+
+### least-squares
+**(least-squares A B)**
+```
+Computes least-squares solution to a linear matrix equation.
+
+Intended usage: (let [X (least-squares A B)] ....)
+```
