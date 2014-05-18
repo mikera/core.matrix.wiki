@@ -40,3 +40,4 @@ These pages contain working ideas, notes and discussions for future development.
 * [[Selectors and Indexing]]
 * [[Sorting]]
 * [[NDArray Implementation]] - design notes for Clojure NDArray implementation
+* [[Linear algebra API proposal]]
