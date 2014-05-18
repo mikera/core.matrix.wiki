@@ -27,10 +27,10 @@ Computes the rank of a matrix, i.e. the number of linearly independent rows
 Intended usage: (let [r (rank m)] ....)
 ```      
 
-### qr-decomposition
-**(qr-decomposition m)**
+### qr
+**(qr m)**
 
-**(qr-decomposition m r)**
+**(qr m options)**
 ```
 Computes QR decomposition. Returns a map containing matrices with the keys [:Q :R] such that:
 
@@ -39,17 +39,17 @@ Computes QR decomposition. Returns a map containing matrices with the keys [:Q :
 Where:
     - Q is an orthogonal matrix
     - R is an upper triangular matrix (= right triangular matrix)
-If return keys are passed in r parameter, returns only specified keys
+If :return parameter is specified in options map, it returns only specified keys.
 
-Intended usage: (let [{:keys [Q R]} (qr-decomposition M)] ....)
-                (let [{:keys [R]} (qr-decomposition M [:R)] ....)
+Intended usage: (let [{:keys [Q R]} (qr M)] ....)
+                (let [{:keys [R]} (qr M {:return [:R]}) ....)
 ```
 
 
-### cholesky-decomposition
-**(cholesky-decomposition m)**
+### cholesky
+**(cholesky m)**
 
-**(cholesky-decomposition m r)**
+**(cholesky m options)**
 ```
 Computes the Cholesky decomposition of a hermitian, positive definite matrix.
 Returns a map containing two matrices with the keys [:L :L*] such that
@@ -62,14 +62,14 @@ Where
      - L is a lower triangular matrix
      - L* is the conjugate transpose of L
 
-If return keys are passed in r parameter, returns only specified keys
+If :return parameter is specified in options map, it returns only specified keys.
 
-Intended usage: (let [{:keys [L L*]} (cholesky-decomposition M)] ....)
-                (let [{:keys [L*]} (cholesky-decomposition M [:L*])] ....)
+Intended usage: (let [{:keys [L L*]} (cholesky M)] ....)
+                (let [{:keys [L*]} (cholesky M {:return [:L*]})] ....)
 ```
 
-### lu-decomposition
-**(lu-decomposition m)**
+### lu
+**(lu m)**
 ```
 Computes the LU(P) decomposition of a matrix with partial row pivoting.
 Returns a map containing the keys [:L :U :P], such that:
@@ -81,11 +81,11 @@ Where
      - U is an upper triangular matrix
      - P is a permutation matrix
 
-Intended usage: (let [{:keys [L U P]} (lu-decomposition A)] ....)
+Intended usage: (let [{:keys [L U P]} (lu A)] ....)
 ```
 
-### sv-decomposition
-**(sv-decomposition m)**
+### svd
+**(svd m)**
 ```
 Computes the Singular Value decomposition of a matrix.
 Returns a map containing the keys [:U :S :V*] such that:
@@ -96,14 +96,14 @@ Where
     - S is a diagonal matrix whose elements are the singular values of the original matrix
     - V* is an unitary matrix
 
-Intended usage: (let [{:keys [U S V*]} (sv-decomposition M)] ....)
+Intended usage: (let [{:keys [U S V*]} (svd M)] ....)
 ```
 
 
-### eigen-decomposition
-**(eigen-decomposition m)**
+### eigen
+**(eigen m)**
 
-**(eigen-decomposition m r)**
+**(eigen m options)**
 
 ```
 Computes the Eigen decomposition of a diagonalisable matrix.
@@ -116,11 +116,11 @@ Returns a map containing matrices for each of the the keys [:Q :A :Qinv] such th
      - A is a diagonal matrix whose diagonal elements are the eigenvalues.
      - Qinv is the inverse of Q
 
-If return keys are passed in r parameter, returns only specified keys
+If :return parameter is specified in options map, it returns only specified keys.
 
 
-Intended usage: (let [{:keys [Q A Qinv]} (eigen-decomposition M)] ....)
-                (let [{:keys [A]} (eigen-decomposition M [:A])] ....)
+Intended usage: (let [{:keys [Q A Qinv]} (eigen M)] ....)
+                (let [{:keys [A]} (eigen M {:return [:A]})] ....)
 ```
 
 ### solve
