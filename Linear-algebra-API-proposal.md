@@ -3,20 +3,17 @@ Namespace: `clojure.core.matrix.linear`
 ### norm
 **(norm x)**
 
-**(norm x type)**
+**(norm x p)**
 ```
-Computes norm of matrix or vector X. Norm is specified by type parameter.
-By default, calculates 2 norm for vectors and Frobenius norm for matrices. 
+Computes norm of matrix or vector X. p argument specifies p norm.
+By default calculates 2 norm for vector and Frobenius norm for matrix.
 
-Norm types:
-:fro - Frobenius norm
-:inf - Infinity norm
-:-inf
-p norms are specified with a number
+Special cases of p argument:
+Double/POSITIVE_INFINITY - Infinity norm
 
-Intendend usage: (let [n (norm v 2)] ....)
-                 (let [n (norm v :fro)] ....)
-                 (let [n (norm v)] ....)
+Intended usage: (let [n (norm v 1)] ....)
+                (let [n (norm v Double/POSITIVE_INFINITY)] ....)
+                (let [n (norm v)] ....)
 ```
 
 ### rank
