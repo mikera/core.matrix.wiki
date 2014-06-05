@@ -108,19 +108,18 @@ Intended usage: (let [{:keys [U S V*]} (svd M)] ....)
 
 ```
 Computes the Eigen decomposition of a diagonalisable matrix.
-Returns a map containing matrices for each of the the keys [:Q :A :Qinv] such that:
+Returns a map containing matrices for each of the the keys [:Q :A] such that:
 
-      M = Q.A.Qinv
+      M = Q.A.Q⁻¹
 
    Where:
      - Q is a matrix where each column is the ith normalised eigenvector of M
      - A is a diagonal matrix whose diagonal elements are the eigenvalues.
-     - Qinv is the inverse of Q
+     - Q⁻¹ is the inverse of Q
 
 If :return parameter is specified in options map, it returns only specified keys.
 
-
-Intended usage: (let [{:keys [Q A Qinv]} (eigen M)] ....)
+Intended usage: (let [{:keys [Q A]} (eigen M)] ....)
                 (let [{:keys [A]} (eigen M {:return [:A]})] ....)
 ```
 
