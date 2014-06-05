@@ -83,6 +83,7 @@ Intended usage: (let [{:keys [L U P]} (lu A)] ....)
 
 ### svd
 **(svd m)**
+**(svd m options)**
 ```
 Computes the Singular Value decomposition of a matrix.
 Returns a map containing the keys [:U :S :V*] such that:
@@ -93,7 +94,10 @@ Where
     - S is a diagonal matrix whose elements are the singular values of the original matrix
     - V* is an unitary matrix
 
+If :return parameter is specified in options map, it returns only specified keys.
+
 Intended usage: (let [{:keys [U S V*]} (svd M)] ....)
+                (let [{:keys [S]} (svd M {:return [:S]})] ....)
 ```
 
 
