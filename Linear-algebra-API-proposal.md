@@ -114,8 +114,8 @@ Returns a map containing matrices for each of the the keys [:Q :rA :iA] such tha
 
    Where:
      - Q is a matrix where each column is the ith normalised eigenvector of M
-     - rA is a diagonal matrix whose diagonal elements are the real numbers of eigenvalues.
-     - iA is a diagonal matrix whose diagonal elements are the imaginary units of eigenvalues.
+     - rA is a vector whose elements are the real numbers of eigenvalues.
+     - iA is a vector whose elements are the imaginary units of eigenvalues.
      - Q⁻¹ is the inverse of Q
 
 If :return parameter is specified in options map, it returns only specified keys.
