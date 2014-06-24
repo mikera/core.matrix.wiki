@@ -119,33 +119,11 @@ Returns a map containing matrices for each of the the keys [:Q :rA :iA] such tha
      - Q⁻¹ is the inverse of Q
 
 If :return parameter is specified in options map, it returns only specified keys.
+if :symmetric parameter is true in options map, symmetric eigenvalue decomposition will be performed.
 
 Intended usage: (let [{:keys [Q rA iA]} (eigen M)] ....)
+                (let [{:keys [Q rA iA]} (eigen M {:symmetric true)] ....)
                 (let [{:keys [Q rA]} (eigen M {:return [:Q :rA]})] ....)
-```
-
-
-### symmetric-eigen
-**(symmetric-eigen m)**
-
-**(symmetric-eigen m options)**
-
-```
-Computes the Eigen decomposition of a symmetric matrix.
-It is supposed to be much faster on symmetric matrices than general version.
-Returns a map containing matrices for each of the the keys [:Q :A] such that:
-
-      M = Q.A.Q⁻¹
-
-   Where:
-     - Q is a matrix where each column is the ith normalised eigenvector of M
-     - A is a diagonal matrix whose diagonal elements are the eigenvalues.
-     - Q⁻¹ is the inverse of Q
-
-If :return parameter is specified in options map, it returns only specified keys.
-
-Intended usage: (let [{:keys [Q A]} (symmetric-eigen M)] ....)
-                (let [{:keys [Q A]} (symmetric-eigen M {:return [:Q :A]})] ....)
 ```
 
 
