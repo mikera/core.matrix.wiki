@@ -108,6 +108,31 @@ Intended usage: (let [{:keys [U S V*]} (svd M)] ....)
 
 ```
 Computes the Eigen decomposition of a diagonalisable matrix.
+Returns a map containing matrices for each of the the keys [:Q :rA :iA] such that:
+
+      M = Q.A.Q⁻¹
+
+   Where:
+     - Q is a matrix where each column is the ith normalised eigenvector of M
+     - rA is a diagonal matrix whose diagonal elements are the real numbers of eigenvalues.
+     - iA is a diagonal matrix whose diagonal elements are the imaginary units of eigenvalues.
+     - Q⁻¹ is the inverse of Q
+
+If :return parameter is specified in options map, it returns only specified keys.
+
+Intended usage: (let [{:keys [Q rA iA]} (eigen M)] ....)
+                (let [{:keys [Q rA]} (eigen M {:return [:Q :rA]})] ....)
+```
+
+
+### symmetric-eigen
+**(symmetric-eigen m)**
+
+**(symmetric-eigen m options)**
+
+```
+Computes the Eigen decomposition of a symmetric matrix.
+It is supposed to be much faster on symmetric matrices than general version.
 Returns a map containing matrices for each of the the keys [:Q :A] such that:
 
       M = Q.A.Q⁻¹
@@ -119,9 +144,10 @@ Returns a map containing matrices for each of the the keys [:Q :A] such that:
 
 If :return parameter is specified in options map, it returns only specified keys.
 
-Intended usage: (let [{:keys [Q A]} (eigen M)] ....)
-                (let [{:keys [A]} (eigen M {:return [:A]})] ....)
+Intended usage: (let [{:keys [Q A]} (symmetric-eigen M)] ....)
+                (let [{:keys [Q A]} (symmetric-eigen M {:return [:Q :A]})] ....)
 ```
+
 
 ### solve
 **(solve A B)**
