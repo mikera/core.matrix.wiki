@@ -41,3 +41,4 @@ These pages contain working ideas, notes and discussions for future development.
 * [[Sorting]]
 * [[NDArray Implementation]] - design notes for Clojure NDArray implementation
 * [[Linear algebra API proposal]]
+* [[Dataset API proposal]]
