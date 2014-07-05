@@ -20,13 +20,15 @@ Returns column name at given index.
 ### select-columns
 **(select-columns ds cols)**
 ```
-Produces a new dataset with the columns in the specified order. cols is a collection of column names to be 
+Produces a new dataset with the columns in the specified order.
+cols is a collection of column names to be selected.
 ```
 
 ### except-columns
 **(except-columns ds cols)**
 ```
 Returns new dataset with all columns except specified.
+cols is a collection of column names to be excluded.
 ```
 
 ### merge-columns
