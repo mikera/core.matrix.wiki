@@ -6,7 +6,7 @@ In order to do that, `Incanter` dataset functions should be implemented in `core
 ## Description
 Dataset is a matrix, i.e. it implements all matrix protocols.
 
-Columns of dataset support heterogeneous datatypes and are uniquely identified by name. On attempt of creating a column with a duplicate name, an exception should be raised.
+Columns of dataset support heterogeneous datatypes and are uniquely identified by name of arbitrary type. On attempt of creating a column with a duplicate name, an exception should be raised.
 
 By default, column names are incrementing Long values starting from 0, i.e. `0, 1, 2, etc`
 
