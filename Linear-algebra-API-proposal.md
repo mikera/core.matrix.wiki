@@ -37,6 +37,7 @@ Where:
     - Q is an orthogonal matrix
     - R is an upper triangular matrix (= right triangular matrix)
 If :return parameter is specified in options map, it returns only specified keys.
+If :compact parameter is specified in options map, compact versions of matrices are returned.
 
 Intended usage: (let [{:keys [Q R]} (qr M)] ....)
                 (let [{:keys [R]} (qr M {:return [:R]}) ....)
