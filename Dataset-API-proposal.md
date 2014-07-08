@@ -20,13 +20,8 @@ Dataset is not `seq`able. In order to get seq of rows, `clojure.core.matrix/rows
 ```
 Creates dataset from:
     column-names and seq of columns
-
+    map of columns with associated list of values.
     matrix - its columns will be used as dataset columns and incrementing Long values starting from 0, i.e. 0, 1, 2, etc will be used as column names.
-
-Creates dataset.
-Cases of m argument type:
-    matrix - 
-    map - its keys will be used as column names and values as columns.
 ```
 ### column-names
 **(column-names ds)**
