@@ -3,8 +3,31 @@ As a part of `Incanter` and `core.matrix` integration process, there is an idea 
 
 In order to do that, `Incanter` dataset functions should be implemented in `core.matrix`.
 
-## API
+## Description
+Dataset is a matrix, i.e. it implements all matrix protocols.
 
+Columns of dataset support heterogeneous datatypes and are uniquely identified by name. On attempt of creating a column with a duplicate name, an exception should be raised.
+
+By default, column names are incrementing Long values starting from 0, i.e. `0, 1, 2, etc`
+
+Dataset is not `seq`able. In order to get seq of rows, `clojure.core.matrix/rows` can be used.
+
+## API
+### dataset
+**(dataset column-names cols)**
+
+**(dataset m)**
+```
+Creates dataset from:
+    column-names and seq of columns
+
+    matrix - its columns will be used as dataset columns and incrementing Long values starting from 0, i.e. 0, 1, 2, etc will be used as column names.
+
+Creates dataset.
+Cases of m argument type:
+    matrix - 
+    map - its keys will be used as column names and values as columns.
+```
 ### column-names
 **(column-names ds)**
 ```
@@ -72,22 +95,10 @@ Returns row at given index.
 Returns a dataset created by combining the rows of the given datasets and/or collections.
 ```
 
-### from-matrix
-**(from-matrix m)**
-```
-Creates dataset from array.
-```
-
 ### to-matrix
 **(to-matrix ds)**
 ```
 Creates matrix from dataset.
-```
-
-### from-map
-**(from-map m)**
-```
-Creates dataset from map of columns with associated list of values.
 ```
 
 ### to-map
