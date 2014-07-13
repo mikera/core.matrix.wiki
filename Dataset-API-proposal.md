@@ -53,17 +53,20 @@ cols is a collection of column names to be excluded.
 **(merge-columns & args)**
 ```
 Returns a dataset created by combining columns of the given datasets.
+In case of columns with duplicate names, an exception is raised.
 ```
 ### add-column
 **(add-column ds col)**
 ```
 Adds column to the dataset.
+If a column with the same name already exists in a dataset, exception would be raised.
 ```
 
 ### rename-columns
 **(rename-columns ds col-map)**
 ```
 Renames columns based on map of old new column name pairs.
+If a column with the same name already exists in a dataset, exception would be raised.
 ```
 
 ### replace-column
