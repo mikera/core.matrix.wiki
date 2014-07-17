@@ -6,7 +6,7 @@ In order to do that, `Incanter` dataset functions should be implemented in `core
 ## Description
 Dataset is a matrix, i.e. it implements all matrix protocols.
 
-Columns of dataset support heterogeneous datatypes and are uniquely identified by name of arbitrary type.
+Columns of dataset support heterogeneous datatypes and are uniquely identified by name of arbitrary type. On attempt of creating a column with a duplicate name, an exception should be raised.
 
 By default, column names are incrementing Long values starting from 0, i.e. `0, 1, 2, etc`
 
@@ -50,23 +50,23 @@ cols is a collection of column names to be excluded.
 ```
 
 ### merge-columns
-**(merge-columns & {:keys [datasets on-duplicate]})**
+**(merge-columns & args)**
 ```
 Returns a dataset created by combining columns of the given datasets.
-In case of columns with duplicate names, :on-duplicate function is called. If it is not passed, exception would be raised.
+In case of columns with duplicate names, an exception is raised.
 ```
 ### add-column
-**(add-column ds colname vals {:keys [on-duplicate]})**
+**(add-column ds col)**
 ```
 Adds column to the dataset.
-If a column with the same name already exists in a dataset, :on-duplicate function is called. If it is not passed, exception would be raised.
+If a column with the same name already exists in a dataset, exception would be raised.
 ```
 
 ### rename-columns
 **(rename-columns ds col-map)**
 ```
 Renames columns based on map of old new column name pairs.
-If a column with the same name already exists in a dataset, :on-duplicate function is called. If it is not passed, exception would be raised.
+If a column with the same name already exists in a dataset, exception would be raised.
 ```
 
 ### replace-column
