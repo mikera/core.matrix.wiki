@@ -53,7 +53,7 @@ cols is a collection of column names to be excluded.
 **(merge-columns & args)**
 ```
 Returns a dataset created by combining columns of the given datasets.
-In case of columns with duplicate names, an exception is raised.
+In case of columns with duplicate names, last-one-wins strategy is applied.
 ```
 ### add-column
 **(add-column ds col)**
