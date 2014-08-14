@@ -19,6 +19,7 @@ Key objectives:
 * [[Views]] - what are views, and how to use them
 * [[Matrix Implementations]] - what `core.matrix` implementations are currently available?
 * [[Singular Value Decomposition]] - Singular Value Decomposition
+* [[LU Decomposition]] - LU Decomposition
 * [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj Wiki
 
 ### Information for core.matrix developers and implementers
