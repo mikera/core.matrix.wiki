@@ -1,5 +1,3 @@
-Singular Value Decomposition
-============================
 For any matrix A ∈ ℝ<sup>m×n</sup> there exist orthogonal matrices U ∈ ℝ<sup>m×m</sup>, V ∈ ℝ<sup>n×n</sup> and a ’diagonal’ matrix Σ ∈ ℝ<sup>m×n</sup> with diagonal entries
 <br>
 σ<sub>1</sub> ≥ · · · ≥ σ<sub>r</sub> > σ<sub>r+1</sub> = · · · = σ<sub>min{m,n}</sub> = 0
