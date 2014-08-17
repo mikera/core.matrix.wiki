@@ -21,6 +21,7 @@ Key objectives:
 * [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj 
 * [[Singular Value Decomposition]] - Singular Value Decomposition
 * [[LU Decomposition]] - LU Decomposition
+* [[QR Decomposition]] - QR Decomposition
 * [[Cholesky Decomposition]] - Cholesky DecompositionWiki
 
 ### Information for core.matrix developers and implementers
