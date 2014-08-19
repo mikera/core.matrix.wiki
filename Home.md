@@ -18,6 +18,7 @@ Key objectives:
 * [[Broadcasting]] - how broadcasting works in `core.matrix`
 * [[Views]] - what are views, and how to use them
 * [[Matrix Implementations]] - what `core.matrix` implementations are currently available?
+* [[Linear Algebra]] - Linear algebra functions in core.matrix
 * [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj 
 
 ### Information for core.matrix developers and implementers
