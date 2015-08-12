@@ -10,7 +10,7 @@ Key objectives:
 * Enable pluggable support for different underlying matrix library implementations
 * Provide a general purpose n-dimensional array implementation (NumPy style)
 * Provide a foundation layer for other projects (e.g. [Incanter](http://incanter.org/))
-* Maintain excellent performance wherever possible
+* Enable best-in-class performance wherever possible
 
 ### Tutorials / guides
 
