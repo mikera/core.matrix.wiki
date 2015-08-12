@@ -15,7 +15,7 @@ Key objectives:
 ### Tutorials / guides
 
 * [[Getting Started Guide]]
-* [[The array Abstraction]]
+* [[The Array Abstraction]]
 
 ### Additional information and FAQs
 
