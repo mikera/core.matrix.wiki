@@ -44,7 +44,21 @@ So is a scalar value an array or not?
 Some properties to observe:
 
 ```clojure
+(array? 1.5)
+;; => false    ; a scalar value is not an array
+
+(array? (scalar-array 1.5))
+;; => true     ; a scalar array is an array
+
 (shape 1.0)
 ;; => nil      ; scalars have no shape
 
+(shape (scalar-array 1.0))
+;; => []       ; scalar array have an empty shape vector
 
+(ecount 1.0)   
+;; => 1        ; scalars are just a single element  
+
+(ecount (scalar-array 1.0))   
+;; => 1        ; scalar arrays contain a single element  
+```
