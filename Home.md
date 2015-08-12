@@ -14,6 +14,8 @@ Key objectives:
 
 ### Tutorials / guides
 
+* [[Getting Started Guide]]
+* [[The array Abstraction]]
 * [[Vectors vs. Matrices]] - FAQ on the differences between 1D vectors and 2D matrices
 * [[Broadcasting]] - how broadcasting works in `core.matrix`
 * [[Views]] - what are views, and how to use them
