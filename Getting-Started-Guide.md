@@ -56,7 +56,7 @@ Examples of other useful functions that act on arrays include:
 `core.matrix` provides a wide variety of array operations, but also works hard to make array programming idiomatic for Clojure users. As part of this, a number of "functional programming" style operations are provided as part of the `core.matrix` API. Examples:
 
 ```clojure
-(emap inc [1 2 3 4])          ;; elementwise map - apply a function to all elements 
+(emap inc [1 2 3 4])          ;; elementwise map - apply 'inc' to all elements 
 ;; => [2 3 4 5]
 
 (ereduce * [[1 2] [3 4]])     ;; elementwise reduce: reduce over all elements
