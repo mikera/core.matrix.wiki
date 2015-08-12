@@ -16,7 +16,54 @@ The majority for the `core.matrix` API is provided as functions in the `clojure.
 
 ### 3. Using API functions with Clojure vectors
 
-### 4. Using the `:vectorz` implementation
+Once we have `core.matrix` loaded, it is simple to start manipulating data using `core.matrix` functions. Arguments to `core.matrix` API functions are typically called *arrays*, which refers to any value that can be considered as a multi-dimensional array (see also : [[The Array Abstraction]]). Examples of arrays include:
+
+ - `[1 2 3]` - a one-dimensional vector of three numbers, represented a Clojure vector
+ - `[[1 2] [3 4]]` - a two-dimensional 2x2 matrix, represented a Clojure vector of vectors
+ - `[[[[1]]]]]` - a four-dimensioanl 1x1x1x1 array, represented by nested Clojure vectors
+
+Arrays all have a *shape*, which is defined as the vector of sizes of each dimension. Some examples:
+
+```clojure
+(shape [[1 2] [3 4]])     ;; a 2x2 matrix
+;; => [2 2]
+
+(shape [[1 2 3] [4 5 6]]) ;; a 2x3 matrix
+;; => [2 3]
+
+(shape [1 2 3 4 5])       ;; a length 5 vector
+;; => [5]
+
+(shape 8.0)               ;; a numerical scalar value
+;; => nil                 ;; not an array, so doesn't have any shape
+```
+
+Examples of other useful functions that act on arrays include:
+
+```clojure
+(ecount [[1 2 3] [4 5 6]])     ;; element count of an array
+;; => 6
+
+(esum [1 2 3 4 5])             ;; sum of elements in an array
+;; => 15
+
+(transpose [[1 2] [3 4]])      ;; transpose an array
+;; => [[1 3] [2 4]]
+```
+
+### 4. "Functional" operations on arrays
+
+`core.matrix` provides a wide variety of array operations, but also works hard to make array programming idiomatic for Clojure users. As part of this, a number of "functional programming" style operations are provided as part of the `core.matrix` API. Examples:
+
+```clojure
+(emap inc [1 2 3 4])          ;; elementwise map - apply a function to all elements 
+;; => [2 3 4 5]
+
+(ereduce * [[1 2] [3 4]])     ;; elementwise reduce: reduce over all elements
+;; => 24
+```
+
+### 5. Using the `:vectorz` implementation
 
 Clojure vectors are versatile but may not be the best choice in all circumstances - you can get much better performance from specialised `core.matrix` implementations. 
 
