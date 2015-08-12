@@ -109,8 +109,8 @@ There are a few interesting things to note here:
 Note that is is usually possible to mix parameters across different implementations. The behaviour and resulting is usually determined by the implementation of the *first* argument to the API function, e.g. 
 
 ```clojure
-(mmul [[2.0,-1.0,0.0],[-1.0,0.0,3.0]] v)  ;; First argument is a Clojure vector
-;; => [0.0 8.0]                           ;; Result is a Clojure vector!
+(mmul [[1 -1 2] [-1 0 3]] v)              ;; First argument is a Clojure vector
+;; => [5.0 8.0]                           ;; Result is a Clojure vector!
 
 (mmul m [1 2 3])                          ;; First argument is a :vectorz vector
 ;; => #vectorz/vector [5.0,8.0]           ;; Result is a :vectorz vector!
