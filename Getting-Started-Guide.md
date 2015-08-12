@@ -1,4 +1,4 @@
-This Wiki page provides a quick introduction to get started with core.matrix, and an overview of key features.
+This Wiki page provides a quick introduction to get started with **core.matrix**, and an overview of key features.
 
 ### 1. Adding the core.matrix dependency
 
