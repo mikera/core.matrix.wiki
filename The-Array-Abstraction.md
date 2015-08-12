@@ -29,3 +29,22 @@ a
 (esum a) 
 ;; => 15                 ;; sum of elements
 ```
+
+### Scalar values vs. scalar arrays
+
+In some senses, a single value (scalar) can be considered as a 0-dimensional array. It doesn't have any dimensions so the shape is `[]`, however it does have a single element (accessible at the index `[]`).
+
+So is a scalar value an array or not?
+
+*core.matrix* takes the following position:
+
+ - Single scalar values are *not* normally counted as arrays. `(array? 7.45) => false`
+ - Implementations may however provide 0-dimensional arrays if they choose. We call these `scalar arrays`
+
+Some properties to observe:
+
+```clojure
+(shape 1.0)
+;; => nil      ; scalars have no shape
+
+
