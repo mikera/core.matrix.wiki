@@ -17,6 +17,11 @@ Key objectives:
 * [[Getting Started Guide]]
 * [[The Array Abstraction]]
 
+For a general introduction, the slide and video from the 2013 Clojure Conj talk are available here:
+
+* http://www.slideshare.net/mikeranderson/2013-1114-enter-thematrix
+* http://www.youtube.com/watch?v=_h9TLJtjSJo
+
 ### Additional information and FAQs
 
 * [[Vectors vs. Matrices]] - FAQ on the differences between 1D vectors and 2D matrices
