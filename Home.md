@@ -1,8 +1,6 @@
-Welcome to the core.matrix wiki!
-
 ### About
 
-`core.matrix` is an API for multi-dimensional array computation in Clojure. This includes vector and matrix maths, and a lot more, using a consistent and idiomatic Clojure API.
+Welcome to the *core.matrix wiki! `core.matrix` is an API for multi-dimensional array computation in Clojure. This includes vector and matrix maths, and a lot more, using a consistent and idiomatic Clojure API.
 
 Key goals of *core.matrix*:
 
@@ -23,6 +21,11 @@ For a general introduction, the slide and video from the 2013 Clojure Conj talk 
 * http://www.slideshare.net/mikeranderson/2013-1114-enter-thematrix
 * http://www.youtube.com/watch?v=_h9TLJtjSJo
 
+### Examples
+
+* [Implementing Google Pagerank](https://github.com/mikera/core.matrix/blob/develop/src/test/clojure/clojure/core/matrix/demo/pagerank.clj)
+* [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj 
+
 ### Additional information and FAQs
 
 * [[Vectors vs. Matrices]] - FAQ on the differences between 1D vectors and 2D matrices
@@ -30,7 +33,6 @@ For a general introduction, the slide and video from the 2013 Clojure Conj talk 
 * [[Views]] - what are views, and how to use them
 * [[Matrix Implementations]] - what `core.matrix` implementations are currently available?
 * [[Linear Algebra]] - Linear algebra functions in core.matrix
-* [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj 
 
 ### Information for core.matrix developers and implementers
 
