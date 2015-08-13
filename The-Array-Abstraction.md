@@ -62,3 +62,16 @@ Some properties to observe:
 (ecount (scalar-array 1.0))   
 ;; => 1        ; scalar arrays contain a single element  
 ```
+
+### Arrays with constrained element types
+
+Many arrays can contain arbitrary element values (e.g. any `java.lang.Object`). However some arrays are constrained to specific element types. Some examples:
+
+* The `:vectorz` implementation constrains all elements to be `double` values. 
+* You can use Java arrays as *core.matrix* arrays, in which case the element type is constrained to be the element type of the underlying Java array
+* Some implementations may constrain a subset of elements in order to implement a specific type of array, e.g. a diagonal matrix that may have any numerical value on the main diagonal but is constrained to be zero elsewhere.
+
+There are two practical reasons why arrays with constrained elements exist:
+
+* For interop purposes, so that *core.matrix* can work with different data representations
+* For performance: constrained data representations may provide significantly better performance by using specialised code
