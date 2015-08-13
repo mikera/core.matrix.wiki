@@ -24,6 +24,7 @@ For a general introduction, the slide and video from the 2013 Clojure Conj talk 
 ### Examples
 
 * [Implementing Google Pagerank](https://github.com/mikera/core.matrix/blob/develop/src/test/clojure/clojure/core/matrix/demo/pagerank.clj)
+* [Simulating Snakes and Ladders](https://github.com/mikera/core.matrix/blob/develop/src/test/clojure/clojure/core/matrix/demo/snakes.clj)
 * [vectorz-clj examples](https://github.com/mikera/vectorz-clj/wiki/Examples) - external link to vectorz-clj 
 
 ### Additional information and FAQs
