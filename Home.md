@@ -4,13 +4,14 @@ Welcome to the core.matrix wiki!
 
 `core.matrix` is an API for multi-dimensional array computation in Clojure. This includes vector and matrix maths, and a lot more, using a consistent and idiomatic Clojure API.
 
-Key objectives:
+Key goals of *core.matrix*:
 
-* Provide a clear, standard API / abstraction for matrix and vector maths in Clojure
-* Enable pluggable support for different underlying matrix library implementations
-* Provide a general purpose n-dimensional array implementation (NumPy style)
-* Provide a foundation layer for other projects (e.g. [Incanter](http://incanter.org/))
-* Enable best-in-class performance wherever possible
+ - Provide a clear, standard API / abstraction for **matrix and array programming** in Clojure
+ - Enable **pluggable** support for different underlying matrix library implementations
+ - Provide a general purpose **n-dimensional array** implementations 
+ - Provide a **foundation** library for other projects (e.g. Incanter)
+ - Enable **high performance** numerical computing
+ - Allow idiomatic Clojure coding for numerical code
 
 ### Tutorials / guides
 
