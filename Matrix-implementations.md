@@ -6,7 +6,7 @@ core.matrix supports multiple implemntations of vector/matrix maths conforming t
 
  - `:persistent-vector` : regular Clojure vectors work as core.matrix implementations
  - `:double-array` : Java double[] arrays work as 1D mutable vectors 
- - `:ndarray` : a general propose mutable n-dimensional array, stores objects of any type
+ - `:ndarray` : a general purpose mutable n-dimensional array, stores objects of any type
  - `:sequence` : Clojure sequences (anything implementing ISeq) can be used
 
 ### Main external core.matrix implementations:
