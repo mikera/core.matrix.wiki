@@ -25,5 +25,19 @@ Mutable view of a single row/column
 ```
 
 ### Submatrix
-
-### Select
+```clojure
+(mat/assign! (mat/submatrix m [[0 3] [2 2]]) (mat/matrix [[8 9]
+                                                          [10 11]
+                                                          [12 13]]))
+;; #vectorz/matrix [[1.0,2.0,8.0,9.0],
+;; [0.0,0.0,10.0,11.0],
+;; [0.0,0.0,12.0,13.0]]
+```
+Matlab equivalent of above code:
+```matlab
+m(1:3, 3:4) = [8 9; 10 11; 12 13]
+```
+Index format for sub matrix is 
+```clojure
+(sub matrix m [[row-start row-length] [col-start col-length]])
+```
