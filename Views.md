@@ -39,5 +39,5 @@ m(1:3, 3:4) = [8 9; 10 11; 12 13]
 ```
 Index format for sub matrix is 
 ```clojure
-(sub matrix m [[row-start row-length] [col-start col-length]])
+(submatrix m [[row-start row-length] [col-start col-length]])
 ```
