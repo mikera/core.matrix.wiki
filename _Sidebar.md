@@ -1,8 +1,10 @@
+- [[Home]]
+
 ### Key Concepts
 
 - [[The Array Abstraction]]
 
-## Guides
+### Guides
 
 - [[Getting Started Guide]]
 - [[Matrix Implementations]]
