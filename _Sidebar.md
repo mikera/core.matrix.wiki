@@ -5,3 +5,4 @@
 ## Guides
 
 - [[Getting Started Guide]]
+- [[Matrix Implementations]]
