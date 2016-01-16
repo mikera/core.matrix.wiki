@@ -6,3 +6,5 @@
 
 - [[Getting Started Guide]]
 - [[Matrix Implementations]]
+- [[Views]]
+- [[Linear Algebra]]
