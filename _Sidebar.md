@@ -1,3 +1,3 @@
-## Key Concepts
+### Key Concepts
 
-[[The Array Abstraction]]
+- [[The Array Abstraction]]
