@@ -6,6 +6,8 @@ First task is to ensure that *core.matrix* is available in your project. The sim
 
 [![Clojars Project](http://clojars.org/net.mikera/core.matrix/latest-version.svg)](http://clojars.org/net.mikera/core.matrix)
 
+Note that you will need Clojure `1.7.0` as a minimum as of *core.matrix* release `0.5.0`. This is because *core.matrix* now uses `.cljc` compilation to support both Clojure and ClojureScript. 
+
 ### 2. Use or require the `clojure.core.matrix` API namespace
 
 The majority for the *core.matrix* API is provided as functions in the `clojure.core.matrix` namespace. You can either `use` or `require` this namespace. If requiring, the usual convention is to use the alias `m` so that functions can be accesses as `m/add` etc. 
