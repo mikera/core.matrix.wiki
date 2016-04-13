@@ -131,6 +131,12 @@ Creates matrix from dataset.
 Returns map of columns with associated list of values.
 ```
 
+### row-maps
+**(row-maps ds)**
+```
+Returns vector of maps with row values.
+```
+
 ### get-element [Deprecated]
 **(get-element ds c r)**
 ```
