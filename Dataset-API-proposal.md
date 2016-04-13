@@ -12,7 +12,9 @@ By default, column names are incrementing Long values starting from 0, i.e. `0, 
 
 Dataset is not `seq`able. In order to get seq of rows, `clojure.core.matrix/rows` can be used.
 
-## API
+## API 
+[**`core.matrix.dataset version 0.51.0`**](https://github.com/mikera/core.matrix/blob/core.matrix-0.51.0/src/main/clojure/clojure/core/matrix/dataset.clj)
+
 ### dataset
 **(dataset column-names cols)**
 
@@ -42,19 +44,35 @@ Produces a new dataset with the columns in the specified order.
 cols is a collection of column names to be selected.
 ```
 
-### except-columns
+### except-columns [Deprecated]
 **(except-columns ds cols)**
 ```
 Returns new dataset with all columns except specified.
 cols is a collection of column names to be excluded.
 ```
 
-### merge-columns
+### remove-columns
+**(remove-columns ds col-names)**
+```
+Returns new dataset with the specified columns removed.
+```
+
+### merge-columns [Deprecated]
 **(merge-columns & args)**
 ```
 Returns a dataset created by combining columns of the given datasets.
 In case of columns with duplicate names, last-one-wins strategy is applied.
 ```
+
+### merge-datasets
+**(merge-datasets ds1 ds2)**
+
+**(merge-datasets ds1 ds2 & args)**
+```
+Returns a dataset created by combining columns of the given datasets. 
+In case of columns with duplicate names, last-one-wins strategy is applied.
+```
+
 ### add-column
 **(add-column ds col)**
 ```
@@ -75,22 +93,30 @@ If a column with the same name already exists in a dataset, exception would be r
 Replaces column in a dataset with new values.
 ```
 
-### update-column
+### update-column [Deprecated]
 **(update-column ds col-name f & args)**
 ```
 Applies function f & args to the specified column of dataset and replaces the column with the resulting new values.
 ```
 
-### get-row
+### get-row [Deprecated]
 **(get-row ds idx)**
 ```
 Returns row at given index.
 ```
 
-### conj-rows
+### conj-rows [Deprecated]
 **(conj-rows & args)**
 ```
 Returns a dataset created by combining the rows of the given datasets and/or collections.
+```
+
+### join-rows
+**(join-rows ds1 ds2)**
+
+**(join-rows ds1 ds2 & args)**
+```
+Returns a dataset created by combining the rows of the given datasets.
 ```
 
 ### to-matrix
@@ -105,20 +131,28 @@ Creates matrix from dataset.
 Returns map of columns with associated list of values.
 ```
 
-### get-element
+### get-element [Deprecated]
 **(get-element ds c r)**
 ```
 Returns element at given column and row.
 ```
 
-### group-by
+### group-by [Deprecated]
 **(group-by ds cols)**
 ```
 Returns a map of datasets, where keys are grouping columns.
 ```
 
-### join
+### join [Deprecated]
 **(join ds & args)**
 ```
 Returns a dataset created by right-joining two or datasets.
+```
+
+### join-columns
+**(join-columns ds1 ds2)**
+
+**(join-columns ds1 ds2 & args)**
+```
+Returns a dataset created by combining the columns of the given datasets.
 ```
