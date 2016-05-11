@@ -74,7 +74,7 @@ In case of columns with duplicate names, last-one-wins strategy is applied.
 ```
 
 ### add-column
-**(add-column ds col)**
+**(add-column ds col-name col)**
 ```
 Adds column to the dataset.
 If a column with the same name already exists in a dataset, exception would be raised.
