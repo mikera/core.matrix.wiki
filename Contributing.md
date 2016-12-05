@@ -21,4 +21,4 @@ Discussions related to core.matrix development generally take place on the "Nume
 - Matthew Willson (mjwillson)
 - Simone Mosciatti (siscia)
 - Robert Lachlan (Heffalump)
-- Jochen Goertler (grtlr)
+- Jochen Görtler (grtlr)
