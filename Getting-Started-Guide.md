@@ -22,8 +22,8 @@ For the purposes of this guide we will `use` the namespace at the REPL as follow
 
 Once we have *core.matrix* loaded, it is simple to start manipulating data using *core.matrix* functions. Arguments to *core.matrix* API functions are typically called *arrays*, which refers to any value that can be considered as a multi-dimensional array (see also : [[The Array Abstraction]]). Examples of arrays include:
 
- - `[1 2 3]` - a one-dimensional vector of three numbers, represented a Clojure vector
- - `[[1 2] [3 4]]` - a two-dimensional 2x2 matrix, represented a Clojure vector of vectors
+ - `[1 2 3]` - a one-dimensional vector of three numbers, represented by a Clojure vector
+ - `[[1 2] [3 4]]` - a two-dimensional 2x2 matrix, represented by a Clojure vector of vectors
  - `[[[[1]]]]]` - a four-dimensional 1x1x1x1 array, represented by nested Clojure vectors
 
 Arrays all have a *shape*, which is defined as the vector of sizes of each dimension. Some examples:
