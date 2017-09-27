@@ -24,7 +24,7 @@ Once we have *core.matrix* loaded, it is simple to start manipulating data using
 
  - `[1 2 3]` - a one-dimensional vector of three numbers, represented by a Clojure vector
  - `[[1 2] [3 4]]` - a two-dimensional 2x2 matrix, represented by a Clojure vector of vectors
- - `[[[[1]]]]]` - a four-dimensional 1x1x1x1 array, represented by nested Clojure vectors
+ - `[[[[1]]]]` - a four-dimensional 1x1x1x1 array, represented by nested Clojure vectors
 
 Arrays all have a *shape*, which is defined as the vector of sizes of each dimension. Some examples:
 
