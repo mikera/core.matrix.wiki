@@ -26,21 +26,21 @@ Then, in the third row, we don't need to do any thing to eliminate the first ele
 ```
 Followed by subtraction of -2 times the second row from the third
 ```
-[[ 1  -2  3]
- [(2) -5  12]
- [(0) (2) 2]]
+[[ 1   -2  3]
+ [(2)  -5  12]
+ [(0) (-2) 2]]
 ```
 Then, U is the resultant matrix, and L is the matrix representing the operations performed, with ones along the diagonals.
 ```
 L = [[ 1  0  0]            U = [[ 1 -2  3]]
      [ 2  1  0]                 [ 0 -1  6]
-     [ 0  2  1]]                [ 0  0  2]
+     [ 0 -2  1]]                [ 0  0  2]
 ```
 and
 ```
      [[ 1  0  0]    [[ 1 -2  3]]   [[ 1  -2  3]
 LU =  [ 2  1  0]  x  [ 0 -1  6]  =  [ 2  -5  12]  = A
-      [ 0  2  1]]    [ 0  0  2]     [ 0   2 -10]]
+      [ 0 -2  1]]    [ 0  0  2]     [ 0   2 -10]]
 ```
 
 
